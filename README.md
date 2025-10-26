@@ -1,18 +1,51 @@
-## Hi there 👋 It's me Thiyagu
+## ☁️ Hi there 👋 I'm Thiyagu
 
-Student @ DRBCCC HINDU COLLEGE
-<img align="right" width="370" height="290" src="https://i.pinimg.com/originals/47/f0/34/47f0342cec72b800463bf003eac1257e.gif">                                                
-- 🌱 I’m currently learning 
-- 👯 I’m looking to collaborate on ML/AI
-- 🤔 I’m looking for help with Placements 
-- 💬 Ask me about Tech
-- 📫 How to reach me :
-<br /> [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/thiyagu-s-ai?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app )
-- 😄 Pronouns: Techie
-- ⚡ Fun fact: I Love to watch anime.
+🎓 **Graduate — DRBCCC Hindu College**  
+💻 **Aspiring Cloud & DevOps Engineer | AWS & Terraform Enthusiast**
 
-### I code in
-<img height="50" width="50" src="https://img.icons8.com/color/48/000000/python.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/c-plus-plus-logo.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/html-5.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/css3.png" />
+<img align="right" width="370" height="290" src="https://i.pinimg.com/originals/47/f0/34/47f0342cec72b800463bf003eac1257e.gif">
 
-### IDE and Tools I Use
-<img height="50" width="50" src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png"/> <img height="50" width="50" src="https://img.icons8.com/color/50/000000/git.png"/> <img height="50" width="50" src="https://img.icons8.com/dusk/64/000000/anaconda.png"/> 
+---
+
+### 🌟 About Me
+- 🌱 Currently learning **AWS Cloud, Terraform, Linux, and DevOps fundamentals**  
+- 🚀 Hands-on experience deploying websites using **S3, EC2 (Apache2 & Nginx)** and automating infra with **Terraform**  
+- 🧠 Exploring **CI/CD, Docker, and networking concepts**  
+- 💬 Passionate about cloud automation and scalable infrastructure  
+- 🤝 Looking for opportunities to start my **career in Cloud / AWS / DevOps**  
+- 📫 Reach me on  
+  [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/thiyagu-s-ai?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)  
+- ⚡ Fun fact: I love **anime** and **building cool tech projects!**
+
+---
+
+### 🛠️ Skills & Tools
+
+#### ☁️ Cloud & DevOps
+<img height="50" width="50" src="https://img.icons8.com/color/48/amazon-web-services.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/linux.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/docker.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/git.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/terraform.png" />
+
+#### 💻 Programming & Web
+<img height="50" width="50" src="https://img.icons8.com/color/48/python.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/c-plus-plus-logo.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/java-coffee-cup-logo.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/html-5.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/css3.png" />
+
+#### ⚙️ IDEs & Tools
+<img height="50" width="50" src="https://img.icons8.com/color/48/visual-studio-code-2019.png"/> <img height="50" width="50" src="https://img.icons8.com/dusk/64/anaconda.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/terminal.png"/>
+
+---
+
+### 🧩 Projects
+
+#### 🚀 **AWS Cloud Deployments**
+- **S3 Static Hosting:** Hosted a responsive website on **Amazon S3** with public access and CloudFront integration.  
+- **EC2 + Apache2:** Deployed a website on **Ubuntu EC2** using **Apache2**; managed SSH, Security Groups, and UFW.  
+- **EC2 + Nginx:** Configured **Nginx** as a web server and reverse proxy on EC2 for performance optimization.  
+- **Infrastructure as Code (Terraform):** Automated repeatable provisioning of AWS resources (S3, EC2, Security Groups, IAM roles) using **Terraform** to enable versioned, modular infrastructure.
+
+#### 🤖 **NOVA – Voice Assistant**
+- Developed a **Python-based voice assistant** for hands-free Windows control.  
+- Integrated **PyQt GUI**, **speech recognition**, and automation features to improve accessibility and productivity.
+
+---
+
+⭐ *"Building, learning, and growing — one cloud at a time!"* ☁️
+
+---
