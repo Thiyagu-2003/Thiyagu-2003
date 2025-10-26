@@ -28,7 +28,9 @@
 <img height="50" width="50" src="https://img.icons8.com/color/48/python.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/c-plus-plus-logo.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/java-coffee-cup-logo.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/html-5.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/css3.png" />
 
 #### ⚙️ IDEs & Tools
-<img height="50" width="50" src="https://img.icons8.com/color/48/visual-studio-code-2019.png"/> <img height="50" width="50" src="https://img.icons8.com/dusk/64/anaconda.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/terminal.png"/>
+<img height="50" width="50" src="https://img.icons8.com/color/48/visual-studio-code-2019.png"/> <img height="50" width="50" src="https://img.icons8.com/dusk/64/anaconda.png"/> 
+
+💠 WinSCP | 💻 PuTTY | 🔑 PuTTYgen
 
 ---
 
