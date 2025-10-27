@@ -28,9 +28,7 @@
 <img height="50" width="50" src="https://img.icons8.com/color/48/python.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/c-plus-plus-logo.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/java-coffee-cup-logo.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/html-5.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/css3.png" />
 
 #### ⚙️ IDEs & Tools
-<img height="50" width="50" src="https://img.icons8.com/color/48/visual-studio-code-2019.png"/> <img height="50" width="50" src="https://img.icons8.com/dusk/64/anaconda.png"/> 
-
-💠 WinSCP | 💻 PuTTY | 🔑 PuTTYgen
+<img height="50" width="50" src="https://img.icons8.com/color/48/visual-studio-code-2019.png"/> <img height="50" width="50" src="https://img.icons8.com/dusk/64/anaconda.png"/>   <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/dc5bb8bb-e99c-4a37-af75-e818c63a7fb5" />  <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/c2519e6d-e74e-448e-a884-d6e32603c068" />  <img width="75" height="90" alt="image" src="https://github.com/user-attachments/assets/9e193bb6-3c8e-4179-bfbe-25347f9358fe" />
 
 ---
 
