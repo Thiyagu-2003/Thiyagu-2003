@@ -13,8 +13,11 @@
 - 🧠 Exploring **CI/CD, Docker, and networking concepts**  
 - 💬 Passionate about cloud automation and scalable infrastructure  
 - 🤝 Looking for opportunities to start my **career in Cloud / AWS / DevOps**  
-- 📫 Reach me on  
-  [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/thiyagu-s-ai?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)  
+- 📫 Reach me on 
+[<img src="https://img.shields.io/badge/Portfolio-thiyagu.cloud-black?style=for-the-badge&logo=google-chrome&logoColor=white" />](https://www.thiyagu.cloud/)
+[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/thiyagu-s-ai)
+
+  
 - ⚡ Fun fact: I love **anime** and **building cool tech projects!**
 
 ---
