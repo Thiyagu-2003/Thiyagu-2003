@@ -3,25 +3,16 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07090E,45:0369a1,100:38bdf8&height=210&section=header&text=Thiyagu%20S&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=DevOps%20Engineer%20%7C%20AWS%20Certified%20Cloud%20Practitioner&descAlignY=60&descSize=17&animation=scaleIn" width="100%" />
 </p>
 
-<!-- Animated Terminal Typing Effect -->
+<!-- Animated Terminal Typing Effect (single-line cycling so nothing clips) -->
 <p align="center">
   <a href="https://me.thiyagu.workers.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=70&lines=%24+whoami+%E2%86%92+DevOps+Engineer+%40+Unipro+Tech+Solutions;%24+stack+%E2%86%92+AWS+%E2%80%A2+Jenkins+%E2%80%A2+Sonatype+Nexus+%E2%80%A2+Terraform+%E2%80%A2+IIS;%24+open-source+%E2%86%92+UniBackup+Pro+%E2%80%A2+CertFlow+%E2%80%A2+Voice+Assistant+%F0%9F%9A%80" alt="Terminal Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=720&height=42&lines=%24+whoami+%E2%86%92+DevOps+Engineer+%40+Unipro+Tech+Solutions;%24+stack+%E2%86%92+AWS+%E2%80%A2+Jenkins+%E2%80%A2+Sonatype+Nexus+%E2%80%A2+Terraform+%E2%80%A2+IIS;%24+open-source+%E2%86%92+UniBackup+Pro+%E2%80%A2+CertFlow+%E2%80%A2+Voice+Assistant" alt="Terminal Typing Animation" />
   </a>
 </p>
 
-<!-- Action & Live Counter Badges -->
+<!-- Modern Spaced Action Buttons -->
 <p align="center">
-  <a href="https://me.thiyagu.workers.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Live_Portfolio-me.thiyagu.workers.dev-0ea5e9?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/thiyagu-s-ai" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:thiyaguscloud@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-thiyaguscloud%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Thiyagu-2003&label=Profile%20Views&color=0284c7&style=for-the-badge" alt="Profile Views" />
+  <a href="https://me.thiyagu.workers.dev" target="_blank"><img src="https://img.shields.io/badge/Portfolio-me.thiyagu.workers.dev-0ea5e9?style=for-the-badge&labelColor=0f172a&logo=cloudflare&logoColor=38bdf8" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/thiyagu-s-ai" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0284c7?style=for-the-badge&labelColor=0f172a&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:thiyaguscloud@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Talk-1e293b?style=for-the-badge&labelColor=0f172a&logo=gmail&logoColor=38bdf8" alt="Email" /></a>&nbsp;&nbsp;<img src="https://komarev.com/ghpvc/?username=Thiyagu-2003&label=Views&color=0369a1&labelColor=0f172a&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <br/>
