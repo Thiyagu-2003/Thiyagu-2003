@@ -42,7 +42,9 @@
 | :--- | :--- | :---: | :---: |
 | ☁️ **AWS Certified Cloud Practitioner** | Amazon Web Services | 2025 | [![Credly](https://img.shields.io/badge/Verify-Credly-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/6af4ce09-0416-4ce9-a818-cf09739b5990/public_url) |
 | 🚀 **AWS re/Start Graduate** | Amazon Web Services | 2025 | [![Credly](https://img.shields.io/badge/Verify-Credly-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/8ca6f86f-663d-4308-9940-0e4c4661f07a/) |
-| 🐧 **LFS101: Introduction to Linux** | The Linux Foundation | 2026 | [![Credly](https://img.shields.io/badge/Verify-Credly-003366?style=flat-square&logo=linux&logoColor=white)](https://www.credly.com/earner/earned/badge/75ea92cc-1a07-4a10-a291-3758a0589de7) |
+| 🐧 **LFS101: Introduction to Linux** | The Linux Foundation | 2026 | [![Credly](https://img.shields.io/badge/Verify-Credly-003366?style=flat-square&logo=linux&logoColor=white)](https://www.credly.com/badges/75ea92cc-1a07-4a10-a291-3758a0589de7/public_url) |
+
+<sub>View all verified badges on <a href="https://www.credly.com/users/thiyagu-2003">Credly</a></sub>
 
 </div>
 
