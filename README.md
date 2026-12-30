@@ -69,18 +69,18 @@
 <!-- Live 2x2 GitHub Repo Pin Cards -->
 <p align="center">
   <a href="https://github.com/Thiyagu-2003/Universal-Backup-Tool">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Thiyagu-2003&repo=Universal-Backup-Tool&bg_color=0B0E14&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&border_color=1E293B" alt="UniBackup Pro Repo" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Thiyagu-2003&repo=Universal-Backup-Tool&bg_color=0B0E14&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&border_color=1E293B" alt="UniBackup Pro Repo" />
   </a>
   <a href="https://github.com/Thiyagu-2003/SSL-Cert-Manager">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Thiyagu-2003&repo=SSL-Cert-Manager&bg_color=0B0E14&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&border_color=1E293B" alt="CertFlow Repo" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Thiyagu-2003&repo=SSL-Cert-Manager&bg_color=0B0E14&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&border_color=1E293B" alt="CertFlow Repo" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/Thiyagu-2003/AWS-Projects">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Thiyagu-2003&repo=AWS-Projects&bg_color=0B0E14&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&border_color=1E293B" alt="AWS Projects Repo" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Thiyagu-2003&repo=AWS-Projects&bg_color=0B0E14&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&border_color=1E293B" alt="AWS Projects Repo" />
   </a>
   <a href="https://github.com/Thiyagu-2003/voice-assistance">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Thiyagu-2003&repo=voice-assistance&bg_color=0B0E14&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&border_color=1E293B" alt="Voice Assistant Repo" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Thiyagu-2003&repo=voice-assistance&bg_color=0B0E14&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&border_color=1E293B" alt="Voice Assistant Repo" />
   </a>
 </p>
 
@@ -98,8 +98,8 @@
 ### 📊 Live GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Thiyagu-2003&show_icons=true&hide_border=true&bg_color=0B0E14&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thiyagu-2003&layout=compact&hide_border=true&bg_color=0B0E14&title_color=38BDF8&text_color=E2E8F0" height="170" alt="Top Languages" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Thiyagu-2003&show_icons=true&hide_border=true&bg_color=0B0E14&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Thiyagu-2003&layout=compact&hide_border=true&bg_color=0B0E14&title_color=38BDF8&text_color=E2E8F0" height="170" alt="Top Languages" />
 </p>
 
 <p align="center">
